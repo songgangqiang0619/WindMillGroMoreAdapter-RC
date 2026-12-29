@@ -1,0 +1,20 @@
+{
+  "package": {
+    "arm64_simulator": true,
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/5cf17b6f5ce79afd7c5cd839c77c6b75ca4b983c652a56582833ab1af68a857e/WindMillGroMoreAdapter.xcframework.zip",
+    "filename": "WindMillGroMoreAdapter.xcframework.zip",
+    "files": {
+      "Package.swift": "2402e31ecf945ee1a77c792336c7f26929578395b51705b0a7efe006c01c8175",
+      "Sources/GroMoreAdapterSupport/Support.swift": "b7ca6f19e0bf342867ed48f45622614b4617e0da26d573e0aaf549ac6ebf6ddb"
+    },
+    "product": "GroMoreAdapter",
+    "repo": "WindMillGroMoreAdapter-RC-spm",
+    "sha256": "5cf17b6f5ce79afd7c5cd839c77c6b75ca4b983c652a56582833ab1af68a857e",
+    "tag": "5.12.3",
+    "url": "https://github.com/songgangqiang0619/WindMillGroMoreAdapter-RC-spm.git"
+  },
+  "plan_sha256": "dbe60f9f8710926539650e07405d1c9753ad4eb901e2c6d2350ff6a5499de35a",
+  "sdk_version": "5.12.1",
+  "source_commit": "798dce52cd6521b74353ac69c985fe3240157032",
+  "status": "rc"
+}
