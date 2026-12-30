@@ -1,4 +1,4 @@
-# WindMillGroMoreAdapter-RC-spm
+# WindMillGroMoreAdapter-RC
 
 RC tag `5.12.3` · Product `GroMoreAdapter`.
 
